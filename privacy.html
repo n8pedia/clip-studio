@@ -5,13 +5,15 @@
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#222}a{color:#1a5fd0}h2{margin-top:1.8em}</style></head>
 <body>
 <h1>Clip Studio – Privacy policy</h1>
-<p><i>Last updated: December 14, 2026</i></p>
-<p>Clip Studio is a personal tool that runs only on its owner's own computer. It has no servers, no accounts of its own and no other users. It connects only to the owner's own accounts, and only after the owner signs in and allows it.</p>
+<p><i>Last updated: December 31, 2026</i></p>
+<p>Clip Studio runs on the computer of the person who uses it (the "owner" below). Each person has their own copy and connects their own accounts. Clip Studio has no servers and no accounts of its own, and its makers never receive the owner's data. It connects to an account only after the owner signs in and allows it.</p>
 
 <h2>YouTube (Google)</h2>
 <ul>
   <li><b>YouTube upload</b> (<code>youtube.upload</code>): to upload the clips the owner chooses to the YouTube channel the owner picks.</li>
-  <li><b>YouTube read-only</b> (<code>youtube.readonly</code>): to read the linked channel's name, ID, picture, and its videos' titles, tags and view counts, so the owner can tell channels apart and see what does well.</li>
+  <li><b>YouTube read-only</b> (<code>youtube.readonly</code>): to read the linked channel's name, ID, picture, description, keywords, subscriber count and playlists, and its videos' titles, tags, lengths, and view, like and comment counts, so the owner can tell channels apart and see what does well.</li>
+  <li><b>YouTube manage</b> (<code>youtube.force-ssl</code>): to add captions to the clips the owner uploads, and to put those clips in the playlist the owner picks. Google describes this permission more broadly (it also covers editing and deleting videos and comments). Clip Studio doesn't do any of that.</li>
+  <li><b>YouTube Analytics, read-only</b> (<code>yt-analytics.readonly</code>): to read how the owner's own videos perform: views, watch time, average percentage watched, shares and subscribers gained. These numbers stay on the owner's computer.</li>
 </ul>
 <p>Clip Studio's use and transfer of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Clip Studio uses the YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
@@ -29,18 +31,18 @@
 </ul>
 
 <h2>AI help (Claude)</h2>
-<p>Clip Studio uses the owner's own Claude account (Anthropic) to pick the best moments in the owner's videos and to write titles, captions and hashtags. For that it sends the text spoken in those videos. When the owner asks it to read a linked YouTube channel, it also sends that channel's name, description and its videos' titles, tags and view counts, to suggest what the channel should post. Nothing received from Google, Meta or TikTok is used to train AI models.</p>
+<p>Clip Studio uses the owner's own Claude account (Anthropic) to pick the best moments in the owner's videos and to write titles, captions and hashtags. For that it sends the text spoken in those videos. When the owner asks it to read a linked YouTube channel, it also sends that channel's name, description, keywords and subscriber count, and its videos' titles, tags and view counts, to suggest what the channel should post. It can also send short lessons worked out from the owner's results, such as which kinds of clips get more views than usual. YouTube Analytics numbers are not sent. Nothing received from Google, Meta or TikTok is used to train AI models.</p>
 
 <h2>Where data is kept</h2>
-<p>Sign-in tokens, account names and settings are stored only in a private folder on the owner's computer. Clip Studio sends data only to the services named above, and only to do what the owner asks. No data is sold, shared with anyone else, or used for advertising.</p>
+<p>Sign-in tokens, account names, settings, and the channel details and results Clip Studio has read are stored only on the owner's computer. Clip Studio sends data only to the services named above, and only to do what the owner asks. No data is sold, shared with anyone else, or used for advertising.</p>
 
 <h2 id="delete">Removing access and deleting your data</h2>
 <ul>
-  <li><b>In Clip Studio:</b> Settings &gt; unlink the YouTube channel, Instagram &amp; Facebook, or TikTok. This deletes the stored sign-in for that account from the owner's computer.</li>
+  <li><b>In Clip Studio:</b> Settings &gt; unlink the YouTube channel, Instagram &amp; Facebook, or TikTok. This deletes the stored sign-in for that account from the owner's computer. For YouTube, it also asks Google to end Clip Studio's access.</li>
   <li><b>YouTube:</b> remove Clip Studio at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
   <li><b>Facebook and Instagram:</b> remove it in Facebook Settings &gt; Business integrations (or Apps and websites).</li>
   <li><b>TikTok:</b> remove it in the TikTok app, under Settings and privacy, in the security settings for apps and services.</li>
-  <li>Clip Studio keeps no copy anywhere else, so after these steps nothing remains. To ask about it, email the contact below.</li>
+  <li>Channel details, past results and lessons already saved stay on the owner's computer until the owner deletes them. They are in the <code>_clipper</code> folder inside the Drafts folder (which also holds the owner's clips) and in <code>config\lessons.json</code> inside the app's folder. Clip Studio keeps no copy anywhere else. To ask about it, email the contact below.</li>
 </ul>
 
 <h2>Contact</h2>
